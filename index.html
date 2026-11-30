@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rocket League Sideswipe Web</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="game.js"></script>
+  </head>
+
+  <body>
+    <main class="wrapper">
+      <div class="game-box">
+        <div class="hud">
+          <div class="score">Score : 0 - 0</div>
+          <div class="message">Appuie sur P pour démarrer</div>
+          <div class="boost">Boost : 100%</div>
+        </div>
+
+        <canvas id="game" width="1000" height="500"></canvas>
+
+        <div class="controls">
+          <button class="btn" data-key="left">◀</button>
+          <button class="btn" data-key="right">▶</button>
+          <button class="btn" data-key="jump">Saut</button>
+          <button class="btn" data-key="space">Boost</button>
+          <button class="btn" data-key="pause">P</button>
+        </div>
+
+        <div class="help">
+          Clavier :
+          <span>A ou ← = gauche</span>
+          <span>D ou → = droite</span>
+          <span>W ou ↑ = saut / double saut</span>
+          <span>Espace = boost</span>
+          <span>P = pause / démarrage</span>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
