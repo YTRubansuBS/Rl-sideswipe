@@ -1,0 +1,98 @@
+:root {
+  --bg: #0b1220;
+  --panel: #111827;
+  --border: #334155;
+  --text: #e2e8f0;
+  --accent: #39a1f1;
+  --danger: #e94e5f;
+  --green: #22c55e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+}
+
+.wrapper {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 16px;
+}
+
+.game-box {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.hud {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.score {
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--accent);
+}
+
+.message {
+  font-size: 18px;
+  color: var(--green);
+}
+
+.boost {
+  font-size: 16px;
+  color: #fff;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 1000px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: #08111f;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+.btn {
+  background: #1f2937;
+  color: white;
+  border: 1px solid #475569;
+  border-radius: 10px;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.btn:hover {
+  background: #2a3446;
+}
+
+.help {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #93c5fd;
+}
+
+.help span {
+  margin-right: 10px;
+}
